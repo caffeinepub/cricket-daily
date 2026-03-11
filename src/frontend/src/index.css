@@ -1,0 +1,75 @@
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: url("/assets/fonts/CabinetGrotesk-Variable.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "General Sans";
+  src: url("/assets/fonts/GeneralSans-Variable.woff2") format("woff2");
+  font-weight: 100 700;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.99 0 0;
+    --foreground: 0.15 0.01 250;
+
+    --card: 0.99 0 0;
+    --card-foreground: 0.15 0.01 250;
+
+    --popover: 0.99 0 0;
+    --popover-foreground: 0.15 0.01 250;
+
+    --primary: 0.52 0.14 150;
+    --primary-foreground: 0.99 0 0;
+
+    --secondary: 0.96 0.005 150;
+    --secondary-foreground: 0.25 0.02 150;
+
+    --muted: 0.96 0.005 200;
+    --muted-foreground: 0.5 0.02 250;
+
+    --accent: 0.94 0.02 150;
+    --accent-foreground: 0.25 0.05 150;
+
+    --destructive: 0.55 0.2 25;
+    --destructive-foreground: 0.99 0 0;
+
+    --border: 0.9 0.005 250;
+    --input: 0.9 0.005 250;
+    --ring: 0.52 0.14 150;
+
+    --radius: 0.5rem;
+
+    --chart-1: 0.52 0.14 150;
+    --chart-2: 0.65 0.12 200;
+    --chart-3: 0.6 0.15 30;
+    --chart-4: 0.7 0.1 280;
+    --chart-5: 0.55 0.13 50;
+
+    --sidebar: 0.97 0.005 150;
+    --sidebar-foreground: 0.15 0.01 250;
+    --sidebar-primary: 0.52 0.14 150;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.94 0.02 150;
+    --sidebar-accent-foreground: 0.25 0.05 150;
+    --sidebar-border: 0.9 0.005 250;
+    --sidebar-ring: 0.52 0.14 150;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
